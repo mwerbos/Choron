@@ -61,8 +61,8 @@ class BountiesController < ApplicationController
     if @chore.nil?
       puts "OH GOD WHY JESUS USE VALIDATORS COME ON NOW SERRIOUSLY GUYS"
     end
-    @chore.value=params[:value][:val].to_i
-    @chore.save
+    @bounty.value = params[:value][:val].to_i if params[:value]
+    @bounty.save
     #TODO: Make the bounty get a user's information
     #and update the user parameter accordingly.
     @bounty.user = current_user
@@ -85,8 +85,8 @@ class BountiesController < ApplicationController
     if @chore.nil?
       puts "OH GOD WHY JESUS USE VALIDATORS COME ON NOW SERRIOUSLY GUYS"
     end
-    @chore.value=params[:value][:val].to_i
-    @chore.save
+    @bounty.value = params[:value][:val].to_i if params[:value]
+    @bounty.save
     respond_to do |format|
       if @bounty.save
         format.html { redirect_to @bounty, :notice => 'bounty was successfully updated.' }
@@ -111,3 +111,4 @@ class BountiesController < ApplicationController
   end
   
 end
+
