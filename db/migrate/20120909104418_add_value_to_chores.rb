@@ -3,3 +3,4 @@ class AddValueToChores < ActiveRecord::Migration
     add_column :chores, :value, :integer
   end
 end
+
