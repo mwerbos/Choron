@@ -186,3 +186,4 @@ class ChoresController < ApplicationController
   end
 
 end
+
